@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: cont-1
-          image: sruthikumari94/devopswebapp
+          image: sruthikumari94/devopswebapp:javaapp
           ports:
             - containerPort: 8080
 
